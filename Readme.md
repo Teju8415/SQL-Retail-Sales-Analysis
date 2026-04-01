@@ -29,5 +29,3 @@ The dataset contains retail sales information with the following columns:
 - Top selling products
 - Monthly sales trend
 - Average sales analysis
-
-## Project Structure
